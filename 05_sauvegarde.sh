@@ -1,7 +1,7 @@
 #!/bin/bash
 set -u
 [ "$(id -u)" -eq 0 ] && { echo "Lancez sans sudo."; exit 1; }
-USB_NAME="" # Renseigner le nom de la clé USB si souhaité.
+USB_NAME="MY_USB"
 D="$(xdg-user-dir DESKTOP 2>/dev/null || true)"
 if [ -z "$D" ] || [ "$D" = "$HOME" ]; then D="$HOME/Desktop"; fi
 mkdir -p "$D/Images" "$HOME/Sauvegarde_Images"
